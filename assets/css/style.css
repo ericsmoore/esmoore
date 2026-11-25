@@ -257,7 +257,6 @@ figure img {
 figcaption {
   margin-top: 0.25rem;
   text-align: center;
-  font-style: italic;
   font-size: .9rem;
 }
 
@@ -286,7 +285,6 @@ figcaption {
 .gallery-caption {
   margin-top: 0.25rem;
   text-align: center;
-  font-style: italic;
   font-size: .9rem;
 
   overflow: hidden;
