@@ -12,6 +12,7 @@
 
 html {
   font-size: 22px;
+  scroll-behavior: smooth;
 }
 
 * {
@@ -147,7 +148,7 @@ i {
 
 .smallcaps {
   font-variant: small-caps;
-  letter-spacing: .05rem;
+  letter-spacing: .05em;
 }
 
 /* ========== links ========== */
@@ -161,14 +162,11 @@ a:hover {
   text-decoration-line: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .1rem;
-}
-
-a:hover {
   color: var(--link-active);
 }
 
 .footnotes {
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   margin-top: 3rem;
 }
 
@@ -178,8 +176,8 @@ a:hover {
 
 /* ========== blockquote ========== */
 
-blockquote {
-  font-size: .9rem;
+blockquote, aside {
+  font-size: .85rem;
   margin: 0 0 1rem 2.5rem;
 }
 
@@ -215,8 +213,8 @@ pre, code {
 }
 
 p code, li code {
-  font-size: .75rem;
-  padding: 0rem 0.15rem;
+  font-size: .75em;
+  padding: 0rem 0.15em;
   background-color: #ededed;
   white-space: pre;
 }
@@ -257,7 +255,7 @@ figure img {
 figcaption {
   margin-top: 0.25rem;
   text-align: center;
-  font-size: .9rem;
+  font-size: .85rem;
 }
 
 .gallery {
@@ -285,7 +283,7 @@ figcaption {
 .gallery-caption {
   margin-top: 0.25rem;
   text-align: center;
-  font-size: .9rem;
+  font-size: .85rem;
 
   overflow: hidden;
   white-space: nowrap;
