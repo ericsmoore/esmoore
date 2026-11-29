@@ -12,7 +12,7 @@ an age-old war?*
 *Then which will it be? E--- or V---?*
 
 ![Kakoune editing itself[^1]](editing-kakoune.png "Kakoune editing
-itself {{< fn 1 >}}")
+itself{{< fn 1 >}}")
 
 Better. For almost two months, I've been using
 [Kakoune](https://kakoune.org), a modal code editor much like
