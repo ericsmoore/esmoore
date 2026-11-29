@@ -15,7 +15,7 @@ I have read *The Left Hand of Darkness* and *The Dispossessed*, the
 fourth and fifth novels in the series, respectively. Both, I wish to
 re-read and write about in the future to accompany this post and my
 previous writing on [*The Lathe of Heaven*][lathe] (*not* in the
-cycle---see ["A Note From Ursula"][note]). With this, I suppose, I am
+cycle---see "[A Note From Ursula][note]"). With this, I suppose, I am
 creating a tradition of writing about my favorite author.
 
 The three novels in succession grow in scope. The first,
@@ -45,7 +45,7 @@ into her science fiction is truly enchanting.
 > "You come from very, very long ago. I am old but you are much
 older; you should have died a century ago. Will you remember a
 century from now that in the desert you met a king?" \
-*--- City of Illusions*
+--- *City of Illusions*
 
 [lathe]: /thoughts/the-lathe-of-heaven
 [note]: https://www.ursulakleguin.com/hainish-novels-and-stories

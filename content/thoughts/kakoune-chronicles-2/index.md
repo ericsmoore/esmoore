@@ -179,7 +179,7 @@ as a code editor will come later, or maybe not.*
 the website.
 
 [^2]: See the [official design notes][design] and the article
-["Why Kakoune"][why] by creator Maxime Coste.
+"[Why Kakoune][why]" by creator Maxime Coste.
 
 [^3]: Sitting awhile on this post, I've come to realize that Vim
 and Emacs both play better with sentences. Not a surprise, really;

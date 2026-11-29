@@ -45,8 +45,8 @@ part of the shaft) for cracks or misshapenness and leave any of
 those behind.
 
 Most people probably don't have access to molting geese, so I'll
-mention that John Neal Books sells ["White Goose Quills, Uncut
-Uncured"](https://www.johnnealbooks.com/product/white-goose-quills-uncut-uncured)
+mention that John Neal Books sells [White Goose Quills, Uncut
+Uncured](https://www.johnnealbooks.com/product/white-goose-quills-uncut-uncured)
 for $1.50 each as of 2026, if you're in the United States. I would
 avoid buying the pre-cut or pre-cured feathers, since you won't be
 able to control the process. Turkey feathers are also used for
@@ -252,7 +252,7 @@ described in the *Young Clerk's Assistant*, first published ca.
 
 >Make the Nib of your Pen for the Round & Round-Text Hands the
 breadth of the full Stroke---Make All Your Body-Strokes with the
-Full, & all Hair-Strokes with the corner of Your Pen. [^10]
+Full, & all Hair-Strokes with the corner of Your Pen.[^10]
 
 Though my current results are nowhere near good enough for quality
 work, even my worst quills give a fascinating hint of how to use

@@ -90,8 +90,8 @@ All the while, I'm still working on my penmanship, and I'll have
 some pages to add to [*Ink*](/ink/) in the near-ish future. For
 one, I've been playing with quills sporadically since the summer,
 learning to prep, cure, and cut them. I have enough material now
-to write something of a guide, compiling everything I've learned
-from my own experiments.
+to write [something of a guide](/thoughts/quills), compiling
+everything I've learned from my own experiments.
 
 I also still want to write the occasional post about my reading. I
 won't let [*The Lathe of Heaven*](/thoughts/the-lathe-of-heaven)

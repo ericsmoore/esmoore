@@ -36,7 +36,7 @@ to confront dream and reality. The aliens too, who recognize him
 and his gift. Connection, perhaps love, is the most stable thing
 we have.
 
-The Lathe of Heaven is a beautiful and thought-provoking book. It
+*The Lathe of Heaven* is a beautiful and thought-provoking book. It
 offers few answers to its many questions of power, change, dream
 and reality. Wonderfully written, a pleasure to read, could it be
 anyone but Le Guin?

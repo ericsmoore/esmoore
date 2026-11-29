@@ -18,7 +18,7 @@ define-command vsplit -params .. -command-completion \
 ```
 
 All I had to do was comment out the line that sources the one not
-being used in [my `kakrc`][kakrc]. Both use the same names for the
+being used in my [`kakrc`][kakrc]. Both use the same names for the
 commands so my keybinds don't need to change.
 
 ```kak
