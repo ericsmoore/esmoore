@@ -2,9 +2,9 @@
 <p class="page-subtitle" >
   {{ with .Params.subtitle }}
     {{ . | markdownify }}
-    {{ if and $.IsPage $.Date }}<nobr>&ndash;{{ end }}
+    {{ if and ($.IsPage) ($.Date) (not $.Params.hideDate) }}<nobr>&ndash;{{ end }}
   {{ end }}
-   {{ if $.IsPage }}
+   {{ if and $.IsPage (not $.Params.hideDate) }}
     {{ with .Date }}
       </nobr>{{ .Format "2006.01.02" }}
     {{ end }}
