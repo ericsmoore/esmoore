@@ -39,38 +39,40 @@ parent: "/thoughts/on-apples/"
 
 17. **McIntosh:** 5.5/10
 
-18. **Soluna** 5.3/10
+18. **Aura:** 5.4/10
 
-19. **Empire:** 5.25/10
+19. **Soluna** 5.3/10
 
-20. **Autumn Glory:** 5.25/10
+20. **Empire:** 5.25/10
 
-21. **Gala:** 5/10
+21. **Autumn Glory:** 5.25/10
 
-22. **Lucy Glo:** 5/10
+22. **Gala:** 5/10
 
-23. **Evercrisp:** 5/10
+23. **Lucy Glo:** 5/10
 
-24. **Lady Alice:** 4.8/10
+24. **Evercrisp:** 5/10
 
-25. **Lemonade:** 4.8/10
+25. **Lady Alice:** 4.8/10
 
-26. **Jazz:** 4.75/10
+26. **Lemonade:** 4.8/10
 
-27. **Kissabel Rouge:** 4.75/10
+27. **Jazz:** 4.75/10
 
-28. **Pazazz:** 4.75/10
+28. **Kissabel Rouge:** 4.75/10
 
-29. **Modi:** 4.6/10
+29. **Pazazz:** 4.75/10
 
-30. **Sweetie:** 4.5/10
+30. **Modi:** 4.6/10
 
-31. **Golden Delicious:** 4.5/10
+31. **Sweetie:** 4.5/10
 
-32. **Ambrosia:** 4/10
+32. **Golden Delicious:** 4.5/10
 
-33. **Red Delicious:** 3.5/10
+33. **Ambrosia:** 4/10
 
-34. **Sugarbee:** 3/10
+34. **Red Delicious:** 3.5/10
 
-35. **Fuji:** 2/10
+35. **Sugarbee:** 3/10
+
+36. **Fuji:** 2/10

@@ -1,8 +1,21 @@
 ---
 title: On Apples
 subtitle: "A Cultivar Criticism"
-date: 2026-11-24
+date: 2026-12-01
+hideDate: true
 ---
+
+**Aura**\
+5.4/10
+
+- It would be easy to mistake it for an Opal, only this apple is a
+hint more pale and green, almost the color of pineapple. Squint
+your eyes, and the dark brown lenticels complete the image. On the
+inside, the apple is still half as yellow, and the flesh glistens
+with juice. As for the bite, you get a nice snap and a burst of
+syrup. It's a short-lived pleasure, however, for you soon reach
+the long chore of chewing through skin as the sugar fades, a flat
+and flavorless apple revealed. (2026.12.01)
 
 **Macoun**\
 5.8/10
