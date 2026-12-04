@@ -5,6 +5,20 @@ date: 2026-12-01
 hideDate: true
 ---
 
+*Apples are evaluated only by their quality as a snack. Plain,
+uncooked, sometimes refrigerated. Unless otherwise noted, all
+specimens were purchased from grocery stores in Texas.*
+
+The birth of this page may be in response to judgment of my
+once-uneducated apple preferences. Never should the apple consumer
+consume apples blindly. Genuine apple criticism is the only true
+path to a riper age. (2025.10.04)
+
+Don't care about my incredible effort? Then read the [*Apple
+Ranking*](/thoughts/on-apples/ranked/).
+
+{{< break >}}
+
 **Aura**\
 5.4/10
 
@@ -423,17 +437,3 @@ browning resistance. (2025.09.19)
 - You know what a Gala tastes like. Eh. Soft and boring.
 (2025.09.19)
 
-<br>
-
-[See Rankings](/thoughts/on-apples/ranked/)
-
-{{< break >}}
-
-*Apples are evaluated only by their quality as a snack. Plain,
-uncooked, sometimes refrigerated. Unless otherwise noted, all
-specimens were purchased from grocery stores in Texas.*
-
-The birth of this page may be in response to judgment of my
-once-uneducated apple preferences. Never should the apple consumer
-consume apples blindly. Genuine apple criticism is the only true
-path to a riper age. (2025.10.04)

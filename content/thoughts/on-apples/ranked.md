@@ -5,6 +5,20 @@ hidden: true
 parent: "/thoughts/on-apples/"
 ---
 
+*Apples are evaluated only by their quality as a snack. Plain,
+uncooked, sometimes refrigerated. Unless otherwise noted, all
+specimens were purchased from grocery stores in Texas.*
+
+The birth of this page may be in response to judgment of my
+once-uneducated apple preferences. Never should the apple consumer
+consume apples blindly. Genuine apple criticism is the only true
+path to a riper age. (2025.10.04)
+
+For masterfully expressive and highly sophisticated criticism, see
+[*On Apples*](/thoughts/on-apples/).
+
+{{< break >}}
+
 1. **Sweetango**: 9/10
 
 2. **Honeycrisp**: 7.5/10
