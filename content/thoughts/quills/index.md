@@ -15,11 +15,11 @@ year ago, and could also serve as a guide to getting started with
 this art.
 
 <!--toc:start-->
-- [Part 1: Harass the Waterfowl](#part-1-harass-the-waterfowl)
-- [Part 2: Preparation](#part-2-preparation)
-- [Part 3: Clarification](#part-3-clarification)
-- [Part 4: Cutting](#part-4-cutting)
-- [Next Steps & Further Reading](#next-steps--further-reading)
+- Part 1: Harass the Waterfowl
+- Part 2: Preparation
+- Part 3: Clarification
+- Part 4: Cutting
+- Next Steps & Further Reading
 <!--toc:end-->
 
 ## Part 1: Harass the Waterfowl
@@ -296,7 +296,7 @@ in *The Calligrapher's Handbook*, ed. Heather Child (1986), 15--16.
 [^6]: Jackson, 23--24.
 
 [^7]: Jackson, illus. 10.
-[(non-transparent)](./quill-diagram-jackson.jpg)
+([non-transparent](./quill-diagram-jackson.jpg))
 
 [^8]: Jackson, illus. 14--15.
 
