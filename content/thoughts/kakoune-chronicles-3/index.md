@@ -119,9 +119,9 @@ Crucially, each range descriptor and label is a separate selection, over which w
 
 This section of code demonstrates a few quirks of Kakoune script. Since we are in a draft context and have left the original buffer, we aren't allowed to set any options in the window scope. In fact, there is fundamentally no window as soon as the buffer is changed. Furthermore, buffer scope is also complicated by the fact that we're working in a scratch buffer.^1^ In this case, we want window scope, since Jump Mode and its state are only meaningful in the window that initiated it, but we also need the capture groups that depend on the disposable current selection. As a workaround, a recursive expansion is used to replace each selection with the command that appends the relevant options, exactly as if it were to be executed normally in the window.^2^ Effectively, we've created a script in the scratch buffer, which, after yanking, can be executed back in the regular client. Notice that we pass `-save-regs ''` so that the yank register is not rewritten. This technique is used multiple times throughout the code.
 
->^1^ The selection map shouldn't be buffer local anyway. If you have two views into the same buffer trying to use Jump Mode at the same time, they shouldn't share state.
+{{< aside >}}^1^ The selection map shouldn't be buffer local anyway. If you have two views into the same buffer trying to use Jump Mode at the same time, they shouldn't share state.{{< /aside >}}
 
->^2^ The same expansion mechanism that allows us to expand the capture groups before setting the register could also be used to expand the selection context before evaluating the `set-option` commands in the main context. I have experimented with this idea, and it works properly and seems cleaner. I wonder if there was a reason Mathieu Ablasou avoided this? Perhaps there is a significant cost to switching context for every selection rather than once at the end? It did not seem noticeably slower in practice.
+{{< aside >}}^2^ The same expansion mechanism that allows us to expand the capture groups before setting the register could also be used to expand the selection context before evaluating the `set-option` commands in the main context. I have experimented with this idea, and it works properly and seems cleaner. I wonder if there was a reason Mathieu Ablasou avoided this? Perhaps there is a significant cost to switching context for every selection rather than once at the end? It did not seem noticeably slower in practice.{{< /aside >}}
 
 ### Retrieve a Selection from the Map
 
@@ -230,7 +230,7 @@ map global goto W "<esc>:jump_mode_extend<ret>" -docstring "jump mode extend"
 
 It seems slightly unnatural to put extend mode on `gW` rather than `Gw` in the built-in `goto (extend to)` mode. Unfortunately, it is not a separate mode that we can access for mapping, so `gW` is the simplest.^3^
 
->^3^ `Gw` would need extra hooks on key-press of `g` or `G` to update an option that we can branch on. As an example, this is how `kak-lsp` is able to intercept all the various object selection modes, similarly inaccessible by `map`. This might be relevant in a future Kakoune Chronicle.
+{{< aside >}}^3^ `Gw` would need extra hooks on key-press of `g` or `G` to update an option that we can branch on. As an example, this is how `kak-lsp` is able to intercept all the various object selection modes, similarly inaccessible by `map`. This might be relevant in a future Kakoune Chronicle.{{< /aside >}}
 
 ## Conclusion
 
