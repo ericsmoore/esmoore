@@ -87,7 +87,7 @@ and R. There's a lot of work yet to be done, but I can't complain
 about having an excuse to read.
 
 All the while, I'm still working on my penmanship, and I'll have
-some pages to add to [*Ink*](/ink/) in the near-ish future. For
+some pages to add to *Ink* in the near-ish future. For
 one, I've been playing with quills sporadically since the summer,
 learning to prep, cure, and cut them. I have enough material now
 to write [something of a guide](/thoughts/quills), compiling
@@ -96,7 +96,7 @@ everything I've learned from my own experiments.
 I also still want to write the occasional post about my reading. I
 won't let [*The Lathe of Heaven*](/thoughts/the-lathe-of-heaven)
 be the only book I've written about. However, I've also created a
-new section, [*Works*](/works/), where I hope to branch out and
+new section, *Works*, where I hope to branch out and
 begin making some creative pieces of my own.  Think poetry,
 essays, creative writing, or anything else I might write just for
 the sake of writing.
