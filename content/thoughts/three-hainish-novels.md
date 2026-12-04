@@ -44,8 +44,8 @@ into her science fiction is truly enchanting.
 
 > "You come from very, very long ago. I am old but you are much
 older; you should have died a century ago. Will you remember a
-century from now that in the desert you met a king?" \
---- *City of Illusions*
+century from now that in the desert you met a king?" (*City of
+Illusions*)
 
 [lathe]: /thoughts/the-lathe-of-heaven
 [note]: https://www.ursulakleguin.com/hainish-novels-and-stories
