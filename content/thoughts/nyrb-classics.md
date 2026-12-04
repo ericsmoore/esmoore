@@ -57,7 +57,6 @@ thoughtful review. I'll try to remember to link to it when I
 {{< /comment >}} -->
 
 ### Friday, Michel Tournier
-- Originally Published 1967
 
 A retelling of the classic story of Robinson Crusoe. I've never
 read Defoe's original work, so this is my first introduction to
@@ -83,7 +82,6 @@ thickness of the mire, and yet others that are hard and sonorous
 as ebony.
 
 ### The Universal Baseball Association Inc., Robert Coover
-- Originally Published 1968
 
 I have never played or followed baseball. I couldn't describe how
 the game is played. First opening this book and reading the title,
