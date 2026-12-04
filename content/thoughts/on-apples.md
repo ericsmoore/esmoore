@@ -2,6 +2,7 @@
 title: On Apples
 subtitle: "A Cultivar Criticism"
 date: 2026-12-01
+star: true
 hideDate: true
 ---
 

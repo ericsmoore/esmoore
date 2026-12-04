@@ -2,7 +2,8 @@
 title: Apple Ranking
 subtitle: Best Apples, Ranked Objectively
 hidden: true
-parent: "/thoughts/on-apples/"
+date: 2026-12-01
+hideDate: true
 ---
 
 *Apples are evaluated only by their quality as a snack. Plain,

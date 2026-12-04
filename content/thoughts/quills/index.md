@@ -2,6 +2,7 @@
 Title: Quills
 Subtitle: Sourcing, Curing & Cutting
 Date: 2026-06-06
+star: true
 ---
 
 Many historical scripts and modern variants owe much of their form
