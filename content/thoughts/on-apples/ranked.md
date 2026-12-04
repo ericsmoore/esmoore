@@ -14,7 +14,7 @@ once-uneducated apple preferences. Never should the apple consumer
 consume apples blindly. Genuine apple criticism is the only true
 path to a riper age. (2025.10.04)
 
-For masterfully expressive and highly sophisticated criticism, see
+For masterfully written and highly sophisticated criticism, see
 [*On Apples*](/thoughts/on-apples/).
 
 {{< break >}}
