@@ -189,7 +189,7 @@ probably not going to make or break the quill, though the rest
 will.
 
 ![Jackson Scoop Cut Diagram[^7]](quill-diagram-scoop.png "The
-scoop cut{{< fn 7 >}}")
+scoop cut {{< fn 7 >}}")
 
 The next goal is to form the shoulders of the pen one at a time.
 The cut should begin around one-fourth of the previous cut's
@@ -201,7 +201,7 @@ the slit.
 
 ![Jackson Shoulder Cuts Diagram[^8]](quill-diagram-shoulders.png
 "Carving the shoulders---rotate with the knife at the start of the
-first shoulder to find the matching point for the second{{< fn 8
+first shoulder to find the matching point for the second {{< fn 8
 >}}")
 
 If the forming of the slit was skipped previously, we could

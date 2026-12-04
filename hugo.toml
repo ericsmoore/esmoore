@@ -18,6 +18,8 @@ ignoreLogs = ['warning-goldmark-raw-html']
     [markup.goldmark.extensions.extras]
       [markup.goldmark.extensions.extras.superscript]
         enable = true
+    [markup.goldmark.extensions.footnote]
+      backlinkHTML = "[return]"
   [markup.goldmark.parser]
     [markup.goldmark.parser.attribute]
       block = true
