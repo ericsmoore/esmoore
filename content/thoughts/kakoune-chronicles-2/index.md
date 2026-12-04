@@ -11,8 +11,7 @@ an age-old war?*
 
 *Then which will it be? E--- or V---?*
 
-![Kakoune editing itself[^1]](editing-kakoune.png "Kakoune editing
-itself {{< fn 1 >}}")
+![Kakoune editing itself](editing-kakoune.png "Kakoune editing itself, [Cabo](https://github.com/ericsmoore/cabo.kak) theme")
 
 Better. For almost two months, I've been using
 [Kakoune](https://kakoune.org), a modal code editor much like
@@ -23,9 +22,16 @@ notes, and a post plus several drafts for this site.
 
 I have not written this to tell you why Kakoune is the best
 editor, even though it is. Others have already done that better
-than I ever could.[^2] Nor am I going to teach you how to use it,
+than I ever could.^1^ Nor am I going to teach you how to use it,
 for the same reason. I do, however, aim to introduce a unique
 perspective on how I'm using Kakoune for creative writing.
+
+{{% aside %}}^1^ See the [official design notes][design] and the article
+"[Why Kakoune][why]" by creator Maxime Coste.
+
+[design]: https://github.com/mawww/kakoune/blob/master/doc/design.asciidoc
+[why]: https://kakoune.org/why-kakoune/why-kakoune.html
+{{% /aside %}}
 
 {{< break >}}
 
@@ -70,7 +76,7 @@ paragraph block by prefixing any of those four commands with alt
 `<a-a>p`). You can do all the same with sentences, and I use
 this more than anything.
 
-This is not a feature unique to Kakoune,[^3] but when combined
+This is not a feature unique to Kakoune,^2^ but when combined
 with the visual and incremental nature of the editor, it gives
 something that writers are likely to appreciate. As you move
 around a sentence or a paragraph, as you pick out pieces from
@@ -82,6 +88,13 @@ with the thought process of a writer: "maybe keep that ending,
 oh cut that part out ... but wait, not that phrase, I like that
 one." Writers may want to mull over their edits a little more
 than `diw` in Vim allows.
+
+{{< aside >}}^2^ Sitting awhile on this post, I've come to realize
+that Vim and Emacs both play better with sentences. Not a
+surprise, really; I will not deny that both editors are more
+*polished* than Kakoune, even if their flaws are polished into
+them. I think it would take only a slight modification to
+Kakoune's source to improve this. {{< /aside >}}
 
 ## Wrapping
 
@@ -126,8 +139,8 @@ an essential part of the simple act of note-taking.
 Personally, I'm okay with one brain, but linked files are still
 valuable in other ways. In my writing, I've been using links to
 explore creative hypertext, and having it work in my editor is
-valuable. There is an excellent [LSP][lsp]
-plugin that you can use to bring servers like Marksman and
+valuable. There is an excellent [LSP plugin][lsp]
+that you can use to bring servers like Marksman and
 Markdown-Oxide into your editor.
 
 It is worth noting that no plugin or external program is needed to
@@ -172,23 +185,5 @@ works for me, I enjoy it, and I want to share that.*
 extending Kakoune. Perhaps a more general discussion of Kakoune
 as a code editor will come later, or maybe not.*
 
-<!--------------------------------------------------------------->
-
-[^1]: Screenshot featuring my theme,
-[Cabo](https://github.com/ericsmoore/cabo.kak), made to match
-the website.
-
-[^2]: See the [official design notes][design] and the article
-"[Why Kakoune][why]" by creator Maxime Coste.
-
-[^3]: Sitting awhile on this post, I've come to realize that Vim
-and Emacs both play better with sentences. Not a surprise, really;
-I will not deny that both editors are more *polished* than
-Kakoune, even if their flaws are polished into them. I think it
-would take only a slight modification to Kakoune's source to
-improve this.
-
 [survey]: https://kakoune-editor.github.io/community-articles/2020/12/12/results_interpretation_first_community_survey.html
-[design]: https://github.com/mawww/kakoune/blob/master/doc/design.asciidoc
-[why]: https://kakoune.org/why-kakoune/why-kakoune.html
 [lsp]: https://github.com/kakoune-lsp/kakoune-lsp
