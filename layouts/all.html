@@ -1,3 +1,6 @@
 {{ define "main" }}
-  {{ .Content }}
+  {{ $c := .Content }}
+  {{ $c = $c | replaceRE `<sup id="fnref[^"]*"><a [^>]*>(\d+)</a></sup>` `<sup class="fnref">$1</sup>` }}
+  {{ $c = $c | replaceRE `\s*<a [^>]*footnote-backref[^>]*>[^<]*</a>` `` }}
+  {{ $c | safeHTML }}
 {{ end }}
