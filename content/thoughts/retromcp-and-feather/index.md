@@ -1,8 +1,7 @@
 ---
 title: RetroMCP & Feather
 subtitle: for Beta 1.7.3 Modding
-date: 2026-12-19
-draft: true
+date: 2026-12-20
 ---
 
 I've been playing a lot of Beta Minecraft lately (an instinctive fear response to final exams), and I got the idea to explore its modding scene (to convince my brain I'm not completely slacking). Surprisingly, I found that the tools for modding ancient versions of the game are still actively used and developed, albeit a little janky. This is an account of my experiment to get things working just the way I wanted.
