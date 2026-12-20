@@ -2,13 +2,14 @@
 title: RetroMCP & Feather
 subtitle: for Beta 1.7.3 Modding
 date: 2026-12-19
+draft: true
 ---
 
 I've been playing a lot of Beta Minecraft lately (an instinctive fear response to final exams), and I got the idea to explore its modding scene (to convince my brain I'm not completely slacking). Surprisingly, I found that the tools for modding ancient versions of the game are still actively used and developed, albeit a little janky. This is an account of my experiment to get things working just the way I wanted.
 
-While the [Ornithe][ornithe] and [Babric][babric] projects port the [Fabric][fabric] mod loader, the modern standard, to old Minecraft versions, many old-school modders still decompile the Minecraft jar and modify the source directly. The recompiled class files are distributed and patched into the game. [RetroMCP][rmcp], a modern rewrite of the original MCP, automates the process of developing mods in this way.
+A common recommendation is to use [Ornithe][ornithe] or [Babric][babric], both of which port the modern [Fabric][fabric] mod loader to old Minecraft versions. However, many old-school modders instead decompile the Minecraft jar and modify the source directly, a method called jar-modding. The recompiled class files are distributed and patched into the game. [RetroMCP][rmcp], a modern rewrite of the original MCP, automates the process of developing mods in this way.
 
-Although Fabric is the standard, I'm interested in RetroMCP for the freedom and simplicity it allows. A mod loader and API would make things easier, but it might also take away some of the fun of tweaking the source code. Another benefit of the modern toolchain is compatibility with other mods, but frankly, I don't care.
+Although Fabric is the modern standard, I'm interested in RetroMCP for the freedom and simplicity it allows. A mod loader and API would make things easier, but it might also take away some of the fun of tweaking the source code. Another benefit of the modern toolchain is compatibility with other mods, but frankly, I don't care.
 
 Regardless of the tool, the classes in all but the very earliest versions of the game are completely obfuscated. The community has created various sets of mappings between the obfuscated names and human-readable versions, allowing the source to be properly understood. For the MCP method in particular, mappings are everything. All development is done on the decompiled source code directly, and the quality depends on the mappings.
 
